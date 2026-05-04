@@ -1,0 +1,111 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Downloads\\ModnationPatcher\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1EA604A7-21F4-D049-0018-834A39677467}|ModnationPatcher\\ModnationPatcher.csproj|d:\\downloads\\modnationpatcher\\modnationpatcher\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EA604A7-21F4-D049-0018-834A39677467}|ModnationPatcher\\ModnationPatcher.csproj|solutionrelative:modnationpatcher\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87F0703E-709D-486E-ABD6-8ADC45DA74F4}|ModnationPatcher\\ModnationPatcher.csproj|D:\\Downloads\\ModnationPatcher\\modnationpatcher\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{87F0703E-709D-486E-ABD6-8ADC45DA74F4}|ModnationPatcher\\ModnationPatcher.csproj|solutionrelative:modnationpatcher\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EA604A7-21F4-D049-0018-834A39677467}|ModnationPatcher\\ModnationPatcher.csproj|d:\\downloads\\modnationpatcher\\modnationpatcher\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EA604A7-21F4-D049-0018-834A39677467}|ModnationPatcher\\ModnationPatcher.csproj|solutionrelative:modnationpatcher\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EA604A7-21F4-D049-0018-834A39677467}|ModnationPatcher\\ModnationPatcher.csproj|d:\\downloads\\modnationpatcher\\modnationpatcher\\main.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{1EA604A7-21F4-D049-0018-834A39677467}|ModnationPatcher\\ModnationPatcher.csproj|solutionrelative:modnationpatcher\\main.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EA604A7-21F4-D049-0018-834A39677467}|ModnationPatcher\\ModnationPatcher.csproj|d:\\downloads\\modnationpatcher\\modnationpatcher\\main.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EA604A7-21F4-D049-0018-834A39677467}|ModnationPatcher\\ModnationPatcher.csproj|solutionrelative:modnationpatcher\\main.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Downloads\\ModnationPatcher\\ModnationPatcher\\Program.cs",
+              "RelativeDocumentMoniker": "ModnationPatcher\\Program.cs",
+              "ToolTip": "D:\\Downloads\\ModnationPatcher\\ModnationPatcher\\Program.cs",
+              "RelativeToolTip": "ModnationPatcher\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T10:18:47.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Main.resx",
+              "DocumentMoniker": "D:\\Downloads\\ModnationPatcher\\ModnationPatcher\\Main.resx",
+              "RelativeDocumentMoniker": "ModnationPatcher\\Main.resx",
+              "ToolTip": "D:\\Downloads\\ModnationPatcher\\ModnationPatcher\\Main.resx",
+              "RelativeToolTip": "ModnationPatcher\\Main.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-05-04T10:03:18.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Main.cs",
+              "DocumentMoniker": "D:\\Downloads\\ModnationPatcher\\ModnationPatcher\\Main.cs",
+              "RelativeDocumentMoniker": "ModnationPatcher\\Main.cs",
+              "ToolTip": "D:\\Downloads\\ModnationPatcher\\ModnationPatcher\\Main.cs",
+              "RelativeToolTip": "ModnationPatcher\\Main.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAD4v1gAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T10:03:15.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Main.Designer.cs",
+              "DocumentMoniker": "D:\\Downloads\\ModnationPatcher\\ModnationPatcher\\Main.Designer.cs",
+              "RelativeDocumentMoniker": "ModnationPatcher\\Main.Designer.cs",
+              "ToolTip": "D:\\Downloads\\ModnationPatcher\\ModnationPatcher\\Main.Designer.cs",
+              "RelativeToolTip": "ModnationPatcher\\Main.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T10:03:12.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Main.cs [Design]",
+              "DocumentMoniker": "D:\\Downloads\\ModnationPatcher\\ModnationPatcher\\Main.cs",
+              "RelativeDocumentMoniker": "ModnationPatcher\\Main.cs",
+              "ToolTip": "D:\\Downloads\\ModnationPatcher\\ModnationPatcher\\Main.cs [Design]",
+              "RelativeToolTip": "ModnationPatcher\\Main.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T10:02:42.776Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
